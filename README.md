@@ -1,18 +1,17 @@
-## Getting Started
+# Gestor de reservas
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Programa para agendar reservas en una peluqueria.
 
-## Folder Structure
+- Elige la opción 1 para agendar: pides nombre, hora y servicio.
+- La hora debe ser entre 8 y 17 y no puede repetirse.
+- La opción 2 lista las reservas guardadas.
+- La opción 3 cancela una reserva por hora.
+- La opción 4 muestra total de citas, citas por servicio y dinero facturado.
+- La opción 5 sale del programa.
 
-The workspace contains two folders by default, where:
+Archivos principales:
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
-
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+- `src/App.java`: arranca el menú.
+- `src/Menu.java`: muestra opciones.
+- `src/Operaciones.java`: gestiona reservas y reportes.
+- `src/Validador.java`: valida entradas del usuario.
